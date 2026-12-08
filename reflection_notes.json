@@ -1,0 +1,10 @@
+[
+  {
+    "topic": "kepler",
+    "note": "Outer planets need a span of at least one full orbit (Jupiter: about 12 years)."
+  },
+  {
+    "topic": "kepler",
+    "note": "fetch_vectors rejects '1 month'; use a step like '30d'."
+  }
+]
